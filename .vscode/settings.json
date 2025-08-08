@@ -1,0 +1,25 @@
+{
+    "files.associations": {
+        "cstdint": "c",
+        "compare": "c",
+        "atomic": "c",
+        "esp_lcd_panel_st7789.h": "c",
+        "esp_lcd_panel_io.h": "c",
+        "esp_lcd_panel_gc9306.h": "c",
+        "esp_lcd_panel_interface.h": "c",
+        "esp_lcd_panel_dev.h": "c",
+        "esp_lcd_panel_ops.h": "c",
+        "array": "c",
+        "string": "c",
+        "string_view": "c",
+        "span": "c",
+        "*.cx": "c",
+        "esp_task_wdt.h": "c",
+        "i_system.h": "c",
+        "doomtype.h": "c",
+        "i2s_std.h": "c",
+        "freertos.h": "c",
+        "io_mux_reg.h": "c",
+        "d_main.h": "c"
+    }
+}
